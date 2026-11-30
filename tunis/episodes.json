@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-10-31.mp3",
-  "title": "Tunis Desk \u2013 Saturday 31 October 2026",
-  "desc": "Running order: Draft 2027 budget, debt heading to 85 per cent of output; LTDH rally for jailed lawyer Ayachi Hammami; UGTT standoff over wages and secondary schools; Nawaat on public media since 2021; Saied in Bizerte for Evacuation Day; Briefly: new parliamentary session, pharmacies suspend third-party payment, meat supply and Russian energy talks; And finally: red shrimp quota.",
-  "date": "Sat, 31 Oct 2026 02:09:01 +0000",
-  "bytes": 9149517,
-  "dur": 762
- },
- {
   "file": "Tunis_Desk_2026-11-01.mp3",
   "title": "Tunis Desk \u2013 Sunday 1 November 2026",
   "desc": "Running order: State security conspiracy case, Ali Hlioui sentenced to thirty-three years; UGTT standoff with the authorities; Draft two thousand and twenty-seven budget, tax reliance and central bank facilities; Nawaat on public media since July twenty-five; Glovo riders' strike; Briefly: parliament session, recruitment plans, prison deaths, death sentence; And finally: El Menzah stadium contract.",
@@ -238,5 +230,13 @@
   "date": "Sun, 29 Nov 2026 02:15:20 +0000",
   "bytes": 9530829,
   "dur": 794
+ },
+ {
+  "file": "Tunis_Desk_2026-11-30.mp3",
+  "title": "Tunis Desk \u2013 Monday 30 November 2026",
+  "desc": "2027 finance bill opens in joint plenary as 27 deputies reject it and the Central Bank is again asked to fund the Treasury; Sfax march for \"work, freedom, national dignity\" backed by UGTT, bar and rights league, framed very differently by Business News and Nawaat; Human rights league documents 30 summer prison deaths, contradicting the justice minister; Speaker Bouderbala rebukes the ISIE over protocol as its budget doubles ahead of 2027 legislative elections; Inkyfada on families of Tunisians in the Russian army and state silence; Briefly: conflicting accounts on lifting a deputy's immunity, incomplete judicial council, state enterprise losses, new ATFD president; And finally: olive oil prices squeeze growers. (La Presse unreachable.)",
+  "date": "Mon, 30 Nov 2026 02:12:42 +0000",
+  "bytes": 10015533,
+  "dur": 834
  }
 ]
