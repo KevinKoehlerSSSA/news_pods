@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-10-31.mp3",
-  "title": "Ankara Desk \u2013 Saturday 31 October 2026",
-  "desc": "Halk TV trustee extends staff leave with no end date; The fund investigation becomes a crisis for the A-K-P; Ozgur Ozel says he would run for president as a last resort; Yeni Yol loses parliamentary group status as DEVA M-P Ertugrul Kaya quits; Uskudar mayor Sinem Dedetas under house arrest; Central bank cuts rate to thirty-six per cent; Briefly: alimony dropped from judicial package, journalist Ismail Ari arrested, Good Party row over Bahceli; And finally: the common Turkic alphabet. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet; T24 and Medyascope were unreachable.",
-  "date": "Sat, 31 Oct 2026 02:13:25 +0000",
-  "bytes": 9225549,
-  "dur": 768
- },
- {
   "file": "Ankara_Desk_2026-11-01.mp3",
   "title": "Ankara Desk \u2013 Sunday 1 November 2026",
   "desc": "Sunday 1 November 2026. Running order: Investment fund scandal reaches the head of Borsa Istanbul; A ruling-party prosecutor accuses the banking regulator; Opposition split and the Bakirkoy municipality raid; Halk TV takeover, T-twenty-four shutdown and Sozcu editors detained; Under-fifteen social media ban begins; Briefly: Mecca alliance pact, new capital markets chief, CVP leader detained, Ozel rally call; And finally: a common Turkic alphabet.",
@@ -238,5 +230,13 @@
   "date": "Sun, 29 Nov 2026 02:14:23 +0000",
   "bytes": 10139661,
   "dur": 844
+ },
+ {
+  "file": "Ankara_Desk_2026-11-30.mp3",
+  "title": "Ankara Desk \u2013 Monday 30 November 2026",
+  "desc": "M-H-P breaks with A-K-P line, opposes lifting New Party leader Ozgur Ozel's immunity, ahead of Ozel's promised Friday announcement; fund scandal: VP Yilmaz says payouts near complete as parliament debates liability shield for liquidators; New Party boycotts peace-process monitoring commission, SAMER survey shows wavering confidence; officials float bringing 2028 elections forward; journalists Saban Sevinc and Mustafa Balci released; Briefly: top courts rule against Imamoglu, Kartal \"justice, bread and freedom\" rally, Erbakan on double standards, Victory Party congress date; And finally: concrete patches on Diyarbakir's basalt walls. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
+  "date": "Mon, 30 Nov 2026 02:14:39 +0000",
+  "bytes": 9336429,
+  "dur": 778
  }
 ]
