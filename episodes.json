@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-10-31.mp3",
-  "title": "Cairo Desk \u2013 Saturday 31 October 2026",
-  "desc": "Running order: Pro-government TV host and MP Mostafa Bakry opposes the end of Sisi's term in 2030 and calls for a new constitution; Dostor's \"chaos plan\" warning names Mada Masr; Wafd party elects its Higher Authority; MP says farmers are jailed over Awqaf land rents; Briefly: Sisi returns from Russia and Hungary, draft laws on adultery penalty, Wafd finances; And finally: the qualifications for president.",
-  "date": "Sat, 31 Oct 2026 02:15:20 +0000",
-  "bytes": 7127757,
-  "dur": 593
- },
- {
   "file": "Cairo_Desk_2026-11-01.mp3",
   "title": "Cairo Desk \u2013 Sunday 1 November 2026",
   "desc": "Running order: Supreme Judicial Council defends the trial in the Mada Masr licensing case; MP Mostafa Bakry calls for a constitutional route for Sisi beyond 2030 and Amr Adib pushes back; Aboul Gheit on anger, hardship and 2011; the party youth coordination reviews its year; Briefly: Alexandria journalists' syndicate vote, draft adultery-penalty laws, Justice Party appointment, Brotherhood media claim; And finally: Nashat El-Deeb and the Putin introduction. Sources: Al-Dostor and Al-Shorouk; Al-Ahram, Al-Masry Al-Youm and Mada Masr could not be reached.",
@@ -238,5 +230,13 @@
   "date": "Sun, 29 Nov 2026 02:18:11 +0000",
   "bytes": 9425997,
   "dur": 785
+ },
+ {
+  "file": "Cairo_Desk_2026-11-30.mp3",
+  "title": "Cairo Desk \u2013 Monday 30 November 2026",
+  "desc": "Waraq Ring Road tanker disaster: five-hour emergency cabinet session and new rules for heavy transport; Justice Party says parliamentary oversight is a right, not a favour; 430 million pounds in donations and the row over sceptics; housing minister promises a law regulating developers; police officer wounded in Qena shootout; Briefly: Social Democratic Party leadership, teacher-parent disputes, Health Insurance appointments, campaign against violence against women; And finally: mahraganat performer's sentence halved. Note: only Al-Shorouk could be reached today.",
+  "date": "Mon, 30 Nov 2026 02:19:17 +0000",
+  "bytes": 9080397,
+  "dur": 756
  }
 ]
