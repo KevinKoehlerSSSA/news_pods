@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-01.mp3",
-  "title": "Tunis Desk \u2013 Sunday 1 November 2026",
-  "desc": "Running order: State security conspiracy case, Ali Hlioui sentenced to thirty-three years; UGTT standoff with the authorities; Draft two thousand and twenty-seven budget, tax reliance and central bank facilities; Nawaat on public media since July twenty-five; Glovo riders' strike; Briefly: parliament session, recruitment plans, prison deaths, death sentence; And finally: El Menzah stadium contract.",
-  "date": "Sun, 01 Nov 2026 02:13:42 +0000",
-  "bytes": 10130733,
-  "dur": 844
- },
- {
   "file": "Tunis_Desk_2026-11-02.mp3",
   "title": "Tunis Desk \u2013 Monday 2 November 2026",
   "desc": "Running order: 2027 budget in parliament, with a deficit near fifteen billion dinars and a 9.8 billion central bank facility; the unemployed graduates law still not applied; the opening of the parliamentary session; two Tunisians reportedly still held in Libya; Glovo riders strike; Briefly: Inkyfada, transport losses, death of Salah Belaid, La Presse; And finally: a patrol boat and embassy renovations.",
@@ -238,5 +230,13 @@
   "date": "Mon, 30 Nov 2026 02:12:42 +0000",
   "bytes": 10015533,
   "dur": 834
+ },
+ {
+  "file": "Tunis_Desk_2026-12-01.mp3",
+  "title": "Tunis Desk \u2013 Tuesday 1 December 2026",
+  "desc": "Finance bill 2027 reaches joint plenary as the finance minister rows back on her call for more citizen effort and 27 deputies threaten a boycott; regional civil-society coordinations spread to Monastir ahead of a 17 December march, with Nawaat reporting a march in Sfax; judge's gag order on the Fouchana triple murder relayed by the paralysed audiovisual regulator, plus the femicide debate; ISIE flags 2027 election timing clash with the 2028 budget as Speaker Bouderbala rebukes the authority; Nawaat investigation into the summer water crisis; Briefly: Slim Chiboub and ex-Manouba governor trials adjourned, Hammamet taxi drivers march on Carthage; And finally: olive oil and tourism. La Presse unreachable.",
+  "date": "Tue, 01 Dec 2026 02:11:21 +0000",
+  "bytes": 10405197,
+  "dur": 867
  }
 ]
