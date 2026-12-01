@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-11-01.mp3",
-  "title": "Ankara Desk \u2013 Sunday 1 November 2026",
-  "desc": "Sunday 1 November 2026. Running order: Investment fund scandal reaches the head of Borsa Istanbul; A ruling-party prosecutor accuses the banking regulator; Opposition split and the Bakirkoy municipality raid; Halk TV takeover, T-twenty-four shutdown and Sozcu editors detained; Under-fifteen social media ban begins; Briefly: Mecca alliance pact, new capital markets chief, CVP leader detained, Ozel rally call; And finally: a common Turkic alphabet.",
-  "date": "Sun, 01 Nov 2026 02:13:04 +0000",
-  "bytes": 8882541,
-  "dur": 740
- },
- {
   "file": "Ankara_Desk_2026-11-02.mp3",
   "title": "Ankara Desk \u2013 Monday 2 November 2026",
   "desc": "A fund investigation reaches the head of Borsa Istanbul and splits the A-K-P camp; bribery claims against Ozgur Ozel and the New Party's denial; opposition mayors defecting and detained; Halk TV seized and the press freedom report; Ocalan moved as the peace process pauses; Briefly: Bahceli's hundred provinces plan, social media age limits, students jailed and Sozcu editors detained; And finally: Erdogan's health care metaphor.",
@@ -238,5 +230,13 @@
   "date": "Mon, 30 Nov 2026 02:14:39 +0000",
   "bytes": 9336429,
   "dur": 778
+ },
+ {
+  "file": "Ankara_Desk_2026-12-01.mp3",
+  "title": "Ankara Desk \u2013 Tuesday 1 December 2026",
+  "desc": "Imamoglu awarded a Brussels degree after his Istanbul diploma is annulled, and prosecutors open a forgery probe; M-H-P refuses to back lifting New Party leader Ozgur Ozel's immunity as pro-government media air anonymous witness claims; Investment fund scandal: 14 more detentions, A-K-P resignations, and a journalist convicted under the disinformation law; Third wave of arrests in the Halk TV probe, including anchors Ece Uner and Deniz Bayramoglu; Parliament sets up peace process monitoring committee without the New Party, as a SAMER survey finds weakening trust; Briefly: Ahmet Ozer's sentence upheld, early election talk, A-K-P congress options, Agiralioglu's tsunami warning; And finally: the battle of the Brussels universities. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
+  "date": "Tue, 01 Dec 2026 02:14:51 +0000",
+  "bytes": 10358541,
+  "dur": 863
  }
 ]
