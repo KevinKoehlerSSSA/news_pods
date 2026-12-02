@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-11-02.mp3",
-  "title": "Ankara Desk \u2013 Monday 2 November 2026",
-  "desc": "A fund investigation reaches the head of Borsa Istanbul and splits the A-K-P camp; bribery claims against Ozgur Ozel and the New Party's denial; opposition mayors defecting and detained; Halk TV seized and the press freedom report; Ocalan moved as the peace process pauses; Briefly: Bahceli's hundred provinces plan, social media age limits, students jailed and Sozcu editors detained; And finally: Erdogan's health care metaphor.",
-  "date": "Mon, 02 Nov 2026 02:13:54 +0000",
-  "bytes": 9457965,
-  "dur": 788
- },
- {
   "file": "Ankara_Desk_2026-11-03.mp3",
   "title": "Ankara Desk \u2013 Tuesday 3 November 2026",
   "desc": "Istanbul Municipality trial hears witnesses; the investment fund scandal turns political; DEM Party takes back councillors elected under a quiet deal with the CHP; allegations against Ozgur Ozel from the Sarigul money-laundering probe; Halk TV takeover and press freedom cases; Briefly: opposition mayors switching to the AKP, the industry budget, Bahceli on new provinces, Gulenist arrests; And finally: Erdogan orders a rethink of alimony rules.",
@@ -238,5 +230,13 @@
   "date": "Tue, 01 Dec 2026 02:14:51 +0000",
   "bytes": 10358541,
   "dur": 863
+ },
+ {
+  "file": "Ankara_Desk_2026-12-02.mp3",
+  "title": "Ankara Desk \u2013 Wednesday 2 December 2026",
+  "desc": "Investment fund scandal: regulator files criminal complaints against 101 people, victims lobby parliament, New Party brochure campaign and Constitutional Court review; Ozel defends Imamoglu's Brussels degree as Daily Sabah questions the university, Kilicdaroglu calls the original annulment political; Erdogan warns against \"social media courts\" amid early-election and AKP congress talk; Peace-process monitoring committee meets without the New Party; Q3 growth at 3 per cent, manufacturing still contracting; Briefly: Bahadir Ozgur sentenced, Seker and Kahveci acquitted in Bahceli case, Halk TV owner on tax debt, Constitutional Court upholds gender reassignment law; And finally: the diploma wars spread to the cabinet. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
+  "date": "Wed, 02 Dec 2026 02:14:37 +0000",
+  "bytes": 9292365,
+  "dur": 774
  }
 ]
