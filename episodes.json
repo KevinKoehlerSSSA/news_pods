@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-11-03.mp3",
-  "title": "Cairo Desk \u2013 Tuesday 3 November 2026",
-  "desc": "Running order: Government crisis-management scenarios for regional escalation and the cost-of-living initiative; Deputy prime minister defends state asset sales as Banque du Caire lists; Journalists walk out of Mansoura children's film festival; Parliament echoes presidential directives after the Egypt 2026 forum; Briefly: old rent law explainer, Sohag private university fees; And finally: a unified form for gold purchases in Alexandria. Sources: Dostor and Shorouk. Al-Ahram, Mada Masr and Al-Masry Al-Youm could not be reached.",
-  "date": "Tue, 03 Nov 2026 02:14:59 +0000",
-  "bytes": 7722477,
-  "dur": 643
- },
- {
   "file": "Cairo_Desk_2026-11-04.mp3",
   "title": "Cairo Desk \u2013 Wednesday 4 November 2026",
   "desc": "Parliament's health committee approves a French loan for health insurance reform, and a remark about loans is struck from the minutes; Cabinet prepares the second phase of Decent Life; the media minister meets influencers while the Journalists Syndicate defines membership; Mostaqbal Watan tours Minya; the Imbaba hospital proposal; briefly, an unexplained police suspension, sick pay under the new labour law, and culture palaces against rumours; and finally, the New Delta documentary. Al-Ahram, Mada Masr and Al-Masry Al-Youm could not be reached.",
@@ -238,5 +230,13 @@
   "date": "Wed, 02 Dec 2026 02:16:06 +0000",
   "bytes": 7670637,
   "dur": 639
+ },
+ {
+  "file": "Cairo_Desk_2026-12-03.mp3",
+  "title": "Cairo Desk \u2013 Thursday 3 December 2026",
+  "desc": "Political fallout from the Warraq ring road crash: resignation calls, Ziad Bahaa El-Din and Senator Mahmoud Muslim on accountability; Housing ministry promises accountability after New Cairo and Fifth Settlement floods; Cabinet raises local wheat procurement price by 200 pounds per ardeb; Missing Ain Shams geology professor Gihad Makeen found in Sixth of October City; National Council for Human Rights on website licensing and UN recommendations; Briefly: prosecution speeding crackdown, Qena police shootout, Aswan official suspended, National Council for Women workshop; And finally: influencers bailed in the Zamalek honey festival case. Sources: Al-Shorouk only; Al-Ahram, Al-Dostor, Mada Masr and Al-Masry Al-Youm could not be reached.",
+  "date": "Thu, 03 Dec 2026 02:16:36 +0000",
+  "bytes": 9748557,
+  "dur": 812
  }
 ]
