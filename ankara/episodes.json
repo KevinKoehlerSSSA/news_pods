@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-11-03.mp3",
-  "title": "Ankara Desk \u2013 Tuesday 3 November 2026",
-  "desc": "Istanbul Municipality trial hears witnesses; the investment fund scandal turns political; DEM Party takes back councillors elected under a quiet deal with the CHP; allegations against Ozgur Ozel from the Sarigul money-laundering probe; Halk TV takeover and press freedom cases; Briefly: opposition mayors switching to the AKP, the industry budget, Bahceli on new provinces, Gulenist arrests; And finally: Erdogan orders a rethink of alimony rules.",
-  "date": "Tue, 03 Nov 2026 02:12:34 +0000",
-  "bytes": 8134317,
-  "dur": 677
- },
- {
   "file": "Ankara_Desk_2026-11-04.mp3",
   "title": "Ankara Desk \u2013 Wednesday 4 November 2026",
   "desc": "Fund scandal widens as former S-P-K officials detained and justice minister alleges a criminal network; DEM Party readmits councillors from its quiet C-H-P pact; Imamoglu trial hears first witnesses; Mardin trustee extended for Ahmet Turk; inflation dips below thirty per cent; briefly: anti-Gulenist operations, Izmir detentions, Milas acting mayor, alimony rules; and finally, an imam's fund protest goes viral. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet; T24 and Medyascope unreachable.",
@@ -238,5 +230,13 @@
   "date": "Wed, 02 Dec 2026 02:14:37 +0000",
   "bytes": 9292365,
   "dur": 774
+ },
+ {
+  "file": "Ankara_Desk_2026-12-03.mp3",
+  "title": "Ankara Desk \u2013 Thursday 3 December 2026",
+  "desc": "Imamoglu's Belgian degree: forgery probe, ministers call it fraud, universities cut ties with VUB, Erdogan and Ozel trade blows; Erdogan receives DEM Party delegation as parliament's peace-process monitoring commission prepares to meet; A-K-P and M-H-P vote down motion to publish the investment fund scandal list; officials float early elections in spring 2028, plus a new poll; Briefly: Ahmet Ozer conviction upheld, Corlu train verdicts upheld, data on sick prisoners withheld, tougher laws on new-generation gangs; And finally: the missing Medusa of the Basilica Cistern.",
+  "date": "Thu, 03 Dec 2026 02:14:01 +0000",
+  "bytes": 9374445,
+  "dur": 781
  }
 ]
