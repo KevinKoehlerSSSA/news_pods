@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-11-05.mp3",
-  "title": "Ankara Desk \u2013 Thursday 5 November 2026",
-  "desc": "Running order: Fund crisis investigation reaches former capital markets regulators; Ozgur Ozel denies bribery claim as the New Party prepares its leadership primary; the Imamoglu trial hears a week of witness allegations; parliament debates the Mecca defence pact; A-K-P and M-H-P municipalities draft law; briefly: Demirtas cases merged, journalists face prison, students jailed over banner, EU report rejected; and finally Erdogan's Anatolian revolution anniversary. T-24 and Medyascope could not be reached.",
-  "date": "Thu, 05 Nov 2026 02:14:14 +0000",
-  "bytes": 8244333,
-  "dur": 687
- },
- {
   "file": "Ankara_Desk_2026-11-06.mp3",
   "title": "Ankara Desk \u2013 Friday 6 November 2026",
   "desc": "Running order: Former minister Fatma Betul Sayan Kaya jailed in the investment fund scandal; Parliament rejects press freedom inquiry as journalists face prosecution and bianet is investigated; Fresh witness claims in the Istanbul Municipality trial; The New Party leadership vote and a Sonar poll with a third of voters undeclared; Kurdish peace process campaign and a CHP defection to the DEM Party; Briefly: Mecca defence pact, Cakici visits Bahceli, Agirel case, anti-Gulenist operations; And finally: COP thirty-one morality pledge. T24 and Medyascope were unreachable.",
@@ -238,5 +230,13 @@
   "date": "Fri, 04 Dec 2026 02:12:37 +0000",
   "bytes": 9129933,
   "dur": 760
+ },
+ {
+  "file": "Ankara_Desk_2026-12-05.mp3",
+  "title": "Ankara Desk \u2013 Saturday 5 December 2026",
+  "desc": "Parliament's new monitoring commission on the peace process meets as Erdogan receives the DEM Party; court hands Istanbul's Eyupsultan district to the AKP as more councillors defect; Imamoglu's Belgian degree, prosecutors' nineteen questions and his Financial Times rebuttal; Ozgur Ozel's New Party pushes for early elections under indictment pressure; record wave of X account blocks and the Halk TV probe; Briefly: Tunc Soyer released, prison sought for Muhittin Bocek, wealth fund takes over Togg, Murat Cepni freed; And finally: 92 years of women's suffrage and a record share of women MPs. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
+  "date": "Sat, 05 Dec 2026 02:13:52 +0000",
+  "bytes": 9550989,
+  "dur": 795
  }
 ]
