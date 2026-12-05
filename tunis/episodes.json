@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-05.mp3",
-  "title": "Tunis Desk \u2013 Thursday 5 November 2026",
-  "desc": "Running order: Budget 2027 and 9.8 billion dinars of central bank financing; Deputies press Kais Saied on jobs for long-term unemployed graduates; Journalist Zied El-Heni, jailed, attacks authoritarianism after a four-year terrorism sentence; Nawaat on the Jebeniana unrest after a death in a police chase; Polygamy referendum proposal; Briefly: digital hearings at the Administrative Tribunal, power cuts, bank credit; And finally: stadium violence law, a black-fly factory and tomato prices.",
-  "date": "Thu, 05 Nov 2026 02:08:15 +0000",
-  "bytes": 8284941,
-  "dur": 690
- },
- {
   "file": "Tunis_Desk_2026-11-06.mp3",
   "title": "Tunis Desk \u2013 Friday 6 November 2026",
   "desc": "Running order: I-S-I-E proposes municipal elections for spring two thousand and twenty-seven; Two thousand and twenty-seven budget hearings, worksite grant cuts and growth doubts; Criminal reconciliation and the president's demand for full recovery of funds; Former tobacco monopoly chief sentenced in absentia to eighteen years; Nawaat on the unrest in Jebeniana; Briefly: young doctors' pay and strike, child online protection bill, new parliamentary session, press freedom; And finally: the Observatory for the Civility of the State.",
@@ -238,5 +230,13 @@
   "date": "Fri, 04 Dec 2026 02:12:39 +0000",
   "bytes": 9903501,
   "dur": 825
+ },
+ {
+  "file": "Tunis_Desk_2026-12-05.mp3",
+  "title": "Tunis Desk \u2013 Saturday 5 December 2026",
+  "desc": "Parliament adopts the 2027 finance law amid friction with the finance minister; ISIE budget rejected, second chamber holds the file; one year on, supporters rally for Chebbi, Hammami and Chaima Issa as prison conditions draw scrutiny; authorities block UGTT banners on Farhat Hached anniversary; Briefly: Mahdia shipwreck, new regional councils, digital-economy labour bill, press measures in the budget; And finally: the parliamentary phrase with no author.",
+  "date": "Sat, 05 Dec 2026 02:10:21 +0000",
+  "bytes": 9185517,
+  "dur": 765
  }
 ]
