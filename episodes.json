@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-11-06.mp3",
-  "title": "Cairo Desk \u2013 Friday 6 November 2026",
-  "desc": "Pay incentives for teachers, doctors and professors and a minimum wage plan; Spending cuts in government offices; Army says two officers killed in the southern gold campaign; MP criticises university incentives; Parliament briefing request on social housing gas costs; Briefly: mining platform, Shield of the South, backdating of incentives; And finally: be extraordinary, but turn up.",
-  "date": "Fri, 06 Nov 2026 02:15:40 +0000",
-  "bytes": 7849197,
-  "dur": 654
- },
- {
   "file": "Cairo_Desk_2026-11-07.mp3",
   "title": "Cairo Desk \u2013 Saturday 7 November 2026",
   "desc": "Saturday 7 November 2026. Sources: Al-Shorouk only (Ahram, Dostor, Mada Masr and Al-Masry blocked). Running order: Holding companies move to the sovereign fund and I M F denial; Cabinet spending-rationalisation order; Social Democratic Party leadership election; Senate agenda on food security; Former interior minister on the Brotherhood; Briefly: Mada Masr closure lead unverified, Misr Life valuation; And finally: persuading young Egyptians to farm.",
@@ -238,5 +230,13 @@
   "date": "Sat, 05 Dec 2026 02:17:39 +0000",
   "bytes": 10211373,
   "dur": 850
+ },
+ {
+  "file": "Cairo_Desk_2026-12-06.mp3",
+  "title": "Cairo Desk \u2013 Sunday 6 December 2026",
+  "desc": "Sources: Al-Shorouk only; Al-Ahram, Al-Dostour and Mada Masr (English and Arabic) returned errors and Al-Masry Al-Youm blocked access. Running order: IMF programme ends with the board meeting on 11 December, the planning ministry's successor transformation programme, Justice Party MP Mohamed Fouad's \"life support\" remark, World Bank's Anna Bjerde on hardship and the delayed household income survey; Sohag historic tree felling, MP Mostafa Mozeirek says five trees were cut, governorate says one; former ministers on teachers paid per lesson at 4,800 pounds and graduates refusing university posts; Ahmed Moussa's \"Egypt does not sell its assets\" and Hassan Heikal's export-first critique; Hurghada state housing seizures referred to prosecution; Port Said industrial zone drainage; Briefly: Kafr El-Sheikh school suspension, potato prices, building-violation settlements in Dakahlia, Alexandria wedding hall ceiling; And finally: Giza microbus driver arrested after viral video.",
+  "date": "Sun, 06 Dec 2026 02:16:50 +0000",
+  "bytes": 9063693,
+  "dur": 755
  }
 ]
