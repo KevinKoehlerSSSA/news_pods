@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-07.mp3",
-  "title": "Tunis Desk \u2013 Saturday 7 November 2026",
-  "desc": "Running order: The 2027 budget goes to parliament on 9 and 10 November, with cuts to work-site wage grants and trade ministry hearings; Trial of Sihem Ben Sedrine and Khaled Krichi postponed to 19 November; Nawaat on police impunity and the Jebeniana unrest; Briefly: new parliamentary session, graduates' unemployment, remote administrative services, social housing land; And finally: AI assistants for company registration.",
-  "date": "Sat, 07 Nov 2026 02:09:54 +0000",
-  "bytes": 7826733,
-  "dur": 652
- },
- {
   "file": "Tunis_Desk_2026-11-08.mp3",
   "title": "Tunis Desk \u2013 Sunday 8 November 2026",
   "desc": "Running order: Saied tells government to end \"crazy\" price rises and denounces deliberate service disruptions; October inflation at 5.6 per cent; 2027 budget trims worksite worker funds; parliament accused of dodging the bread debate; secondary teachers' federation warns of mobilisation; Nawaat on police impunity; Briefly: community land, agricultural census, drug-trafficking sentences; And finally: robots at the business registry.",
@@ -238,5 +230,13 @@
   "date": "Sun, 06 Dec 2026 02:13:14 +0000",
   "bytes": 9737325,
   "dur": 811
+ },
+ {
+  "file": "Tunis_Desk_2026-12-07.mp3",
+  "title": "Tunis Desk \u2013 Monday 7 December 2026",
+  "desc": "Upper chamber passes the 2027 finance bill but strikes four articles, sending it to a joint committee; parliament's row with the electoral commission (ISIE) over its budget reaches the president; UGTT turns the Farhat Hached anniversary into a protest march and calls a mobilisation for 17 December; Nawaat marks one year in prison for Ahmed Najib Chebbi and Chaima Issa ends her hunger strike; Inkyfada sets the 2027 budget against the president's promises; Briefly: inflation steady at 5.6 per cent, health-sector disputes, justice minister on pre-trial detention, dinar gains on the euro; And finally: the ARP staff allowance struck out by the regions council.",
+  "date": "Mon, 07 Dec 2026 02:10:48 +0000",
+  "bytes": 10141677,
+  "dur": 845
  }
 ]
