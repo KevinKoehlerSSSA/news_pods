@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-11-08.mp3",
-  "title": "Ankara Desk \u2013 Sunday 8 November 2026",
-  "desc": "Running order: Investment fund scandal jails a former minister and former regulators; Opposition turmoil as a former minister quits the CHP and a mayor leaves Ozel's YENI Parti; Disinformation probe against bianet; Peace process campaign launched by the presidency; Headscarf row with Azerbaijan; Briefly: gun licences, rector appointments, COP31 morality pledge; And finally: the Mecca alliance bill. T24 and Medyascope could not be reached.",
-  "date": "Sun, 08 Nov 2026 02:12:09 +0000",
-  "bytes": 8625933,
-  "dur": 718
- },
- {
   "file": "Ankara_Desk_2026-11-09.mp3",
   "title": "Ankara Desk \u2013 Monday 9 November 2026",
   "desc": "Investment fund scandal reaches a former A-K-P minister and market regulators; journalists and bianet face disinformation cases; Babacan says early elections near as pension rise is promised; parliament returns with the 2027 budget; YENI Party primary; briefly: H-S-K appointments, C-O-P thirty-one morality pledge; and finally, Istanbul's thousand-lira desserts.",
@@ -238,5 +230,13 @@
   "date": "Mon, 07 Dec 2026 02:13:05 +0000",
   "bytes": 9886221,
   "dur": 823
+ },
+ {
+  "file": "Ankara_Desk_2026-12-08.mp3",
+  "title": "Ankara Desk \u2013 Tuesday 8 December 2026",
+  "desc": "Budget debate opens under the shadow of the investment fund scandal, with new allegations against former A-K-P minister Fatma Betul Sayan Kaya and criticism from the M-H-P and Bulent Arinc; prosecutors summon witnesses over Imamoglu's Belgian degree as Bahceli challenges Ozel on presidential eligibility; the opposition split between Ozel's New Party and Kilicdaroglu's C-H-P; Kurdish peace process stalls at verification as parliament's monitoring committee meets; marriage becomes a condition for TOKI social housing; Briefly: Amasra mine explosion, Interior Ministry curbs on governors' pomp, A-K-P mayor suspended, Erdogan after Cabinet; And finally: a bursting light bulb. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
+  "date": "Tue, 08 Dec 2026 02:13:07 +0000",
+  "bytes": 10082637,
+  "dur": 840
  }
 ]
