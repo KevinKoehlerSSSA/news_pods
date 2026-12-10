@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-10.mp3",
-  "title": "Tunis Desk \u2013 Tuesday 10 November 2026",
-  "desc": "Running order: Parliament opens the 2027 budget debate, with oil at eighty dollars and central bank financing in question; Journalist Zied El-Heni stays in detention as the Carthage land trial moves to 18 December; Secondary school teachers plan protests over broken agreements; Amnesty's Tunisian chapter warns of a public space run by fear; Prices, water and the presidency's narrative; Briefly: jobs, worksite wages, the Alicante trial, olives; And finally: robots at the business registry.",
-  "date": "Tue, 10 Nov 2026 02:09:00 +0000",
-  "bytes": 9004941,
-  "dur": 750
- },
- {
   "file": "Tunis_Desk_2026-11-11.mp3",
   "title": "Tunis Desk \u2013 Wednesday 11 November 2026",
   "desc": "Parliament opens the 2027 budget debate as the head of government invokes sovereignty and economists question growth targets; detained journalist Mohamed Yousfi's doctorate at risk as Inkyfada questions the evidence against him; French unions demand Zied El-Heni's release and the SNJT condemns threats against a journalist; unemployed graduates protest at parliament over Law 18; Kais Saied in Bargou blames fires on the old system; Assabah asks why MPs talk polygamy instead of bread; Briefly: Interior Ministry budget and municipal councils, nuclear centre director dismissed, Gabes pollution, Tunisians recruited by Russia; And finally: an MP says 5,200 dinars is too little for a minister.",
@@ -238,5 +230,13 @@
   "date": "Wed, 09 Dec 2026 02:13:32 +0000",
   "bytes": 10162701,
   "dur": 846
+ },
+ {
+  "file": "Tunis_Desk_2026-12-10.mp3",
+  "title": "Tunis Desk \u2013 Thursday 10 December 2026",
+  "desc": "Finance law 2027: ARP and National Council of Regions fail to agree, Assembly version goes to the President on deadline day, with Inkyfada's budget numbers; UGTT rejects the finance bill and calls a 17 December march; Olfa Hamdi back before the military appeals court, plus Hajer Al-Awadi and Ahmed Najib Chebbi cases; Central bank governor's four debt demands in Geneva; Briefly: ISIE mapping system, Tunisians handed over at Ras Jedir, Gabes pollution notice in France, drugs as security priority; And finally: Sfax postpones its rain prayer. (Tunisie Numerique unreachable.)",
+  "date": "Thu, 10 Dec 2026 02:09:37 +0000",
+  "bytes": 10125261,
+  "dur": 843
  }
 ]
