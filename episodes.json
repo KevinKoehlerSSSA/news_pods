@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-11-11.mp3",
-  "title": "Cairo Desk \u2013 Wednesday 11 November 2026",
-  "desc": "Transport minister Kamel al-Wazir faces resignation calls in parliament after the Al-Ayat train collision kills seven; Cairo court adds 35 entities, mostly European Muslim organisations, to terrorism lists; tax authority says sovereign-body companies now pay tax and floats a receipts lottery; government moves to amend the building-violations reconciliation law; Briefly: Interior Ministry denies detainee beating claim in Dakahlia, Ahmed Moussa's \"secret of Al-Ayat\", rice yield claims; And finally: the hospital \"kidnapping\" that wasn't. Today's sources: Al-Shorouk only \u2014 Mada Masr, Al-Ahram and Al-Dostor returned errors, Al-Masry Al-Youm blocked.",
-  "date": "Wed, 11 Nov 2026 02:18:08 +0000",
-  "bytes": 9782829,
-  "dur": 815
- },
- {
   "file": "Cairo_Desk_2026-11-12.mp3",
   "title": "Cairo Desk \u2013 Thursday 12 November 2026",
   "desc": "Only Al-Shorouk could be reached today; Al-Ahram, Al-Dostor, Mada Masr and Al-Masry Al-Youm were inaccessible. Running order: After the Al-Ayat train collision, prosecution orders technical probe while railway staff face security vetting for Brotherhood links and 262 dismissals; cabinet to announce university pay rise Monday after Sisi's Egypt 2026 Forum directives, plus 34,000 academic posts; former finance minister Maait on the debt and interest burden; House committee backs Al-Azhar law amendment amid \"biased readings\"; steel prices, billet duties and gas cuts; Briefly: Wafd chairman appoints ten to higher council, new Mediterranean coast committee, PM reviews projects with armed forces authorities; And finally: family counselling at the mosque.",
@@ -238,5 +230,13 @@
   "date": "Thu, 10 Dec 2026 02:16:37 +0000",
   "bytes": 9328365,
   "dur": 777
+ },
+ {
+  "file": "Cairo_Desk_2026-12-11.mp3",
+  "title": "Cairo Desk \u2013 Friday 11 December 2026",
+  "desc": "Fuel prices rise for the second time since the Iran war as Egypt's IMF programme reaches its final review; six Matsda2sh fact-checkers referred to criminal trial on terrorism charges; Sisi at the Military Academy on debt, unemployment and youth loyalty; inflation jumps to 14.1 per cent in November as government promises tax relief and wage rises; Briefly: Al-Azhar and Education law amendments in parliament, Giza abduction case referred to the Mufti, Manshiyet Nasser killing sent to trial; And finally: the morning school assembly makes a comeback. Sources: Al-Shorouk in full; Al-Ahram, Al-Dostour and Mada Masr via search summaries; Al-Masry Al-Youm unreachable.",
+  "date": "Fri, 11 Dec 2026 02:16:42 +0000",
+  "bytes": 9414765,
+  "dur": 784
  }
 ]
