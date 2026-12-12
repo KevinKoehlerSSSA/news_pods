@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-12.mp3",
-  "title": "Tunis Desk \u2013 Thursday 12 November 2026",
-  "desc": "Joint parliamentary session examines the presidency's 2027 budget as MPs criticise head of government Sarra Zaafrani Zenzri and a regional council member seeks more powers for the second chamber; unemployed graduates protest over unimplemented Law 18 while ministers promise a recruitment platform; journalists Borhen Bssais and Mourad Zeghidi mark two and a half years in prison, Mohamed Yousfi's doctorate blocked, activist Sami Toussi freed; eight-year sentences in the Al Karama Holding case; interior budget, security recruitment and municipal council rules; Briefly: Gabes pollution, tax burden, the Treasury and the banks, Nawaat on presidential communication; And finally: an MP asks for a pay rise for ministers. Sources: La Presse, Tunisie Numerique, Business News, Nawaat; Assabah unreachable.",
-  "date": "Thu, 12 Nov 2026 02:09:32 +0000",
-  "bytes": 9354285,
-  "dur": 779
- },
- {
   "file": "Tunis_Desk_2026-11-13.mp3",
   "title": "Tunis Desk \u2013 Friday 13 November 2026",
   "desc": "Nine national organisations including the UGTT reject the 2027 finance bill and call a march in Tunis on 17 December, as parliament debates the budget; presidency budget up 8.22 per cent and MPs voice frustration with ministers and the two-chamber decree; activist Abdallah Said freed as Nawaat examines laws criminalising expression; unemployed graduates protest over Law 18; security recruitment, municipal councils and national service reform; Briefly: Unimed and Ridha Charfeddine, Akram Maq referred to trial, energy deficit, inflation; And finally: an MP's AI-style montage with the president.",
@@ -238,5 +230,13 @@
   "date": "Fri, 11 Dec 2026 02:12:31 +0000",
   "bytes": 10123533,
   "dur": 843
+ },
+ {
+  "file": "Tunis_Desk_2026-12-12.mp3",
+  "title": "Tunis Desk \u2013 Saturday 12 December 2026",
+  "desc": "Kais Saied signs the 2027 finance law after the ARP and the National Council of Regions and Districts fail to agree, with Nawaat and Inkyfada on deficits, central bank financing and the burden on wage earners; the UGTT prepares a 17 December march against the 1% solidarity levy; Head of Government Sarra Zaafrani Zenzri forecasts 3.1% growth amid doubts; Sfax femicide and the ATFD's call for a social emergency; Speaker Bouderbala calls for support for the print press; Briefly: Water 2050 strategy, the Larbi Mazni case, Gab\u00e8s pollution case in France, the death of Abdelwahab Abdallah; And finally: the state meat stall. Tunisie Num\u00e9rique could not be reached.",
+  "date": "Sat, 12 Dec 2026 02:09:55 +0000",
+  "bytes": 9335277,
+  "dur": 777
  }
 ]
