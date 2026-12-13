@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-11-13.mp3",
-  "title": "Cairo Desk \u2013 Friday 13 November 2026",
-  "desc": "Opposition-leaning parties open talks on the 2030 presidential election; the Al-Ayat train crash and the fight over Transport Minister Kamel El-Wazir's responsibility; a top general named to head the national crisis management authority; government economic messaging on debt, university pay and the World Economic Forum meeting; the Wafd's internal reorganisation; Briefly: Alexandria content-creator arrests, Remco chairman detained, state media conference, meat prices; And finally: Elham Shahin v Mortada Mansour. Source: Al-Shorouk only (Al-Ahram, Al-Dostor, Mada Masr and Al-Masry Al-Youm unreachable).",
-  "date": "Fri, 13 Nov 2026 02:17:55 +0000",
-  "bytes": 8933517,
-  "dur": 744
- },
- {
   "file": "Cairo_Desk_2026-11-14.mp3",
   "title": "Cairo Desk \u2013 Saturday 14 November 2026",
   "desc": "Sisi's push to regulate informal gold prospecting in the south and a chorus of loyalist party praise; Presidential decree allocates Red Sea coast land to the Finance Ministry for debt management and sukuk; University staff promised a pay rise from July 2027; Minya doctor's death and a muddled Interior Ministry statement; Mostafa Bakry on criticism and the \"crisis of awareness\"; Briefly: inclusive education, engineers' pensions, tomato prices, steel billet licences; And finally: a 91-year-old in the Quran recitation contest. Source note: only Al-Shorouk was reachable today.",
@@ -238,5 +230,13 @@
   "date": "Sat, 12 Dec 2026 02:16:28 +0000",
   "bytes": 9430893,
   "dur": 785
+ },
+ {
+  "file": "Cairo_Desk_2026-12-13.mp3",
+  "title": "Cairo Desk \u2013 Sunday 13 December 2026",
+  "desc": "Matsadaash fact-checking journalists go on trial at Badr terrorism court; Egypt's IMF programme ends after 48 months, days after another fuel price hike; Social Solidarity Minister defends frozen Takaful and Karama payments; Warraq ring road disaster: donations row and the question of responsibility; Senate takes up tax information exchange bill; Briefly: Dakahlia school handshake video, Kafr el-Sheikh assault arrest, pharmacists and expired medicines; And finally: the Sohag schoolboy and his AI police uniform. Sources: Al-Shorouk, Mada Masr (Al-Ahram, Al-Dostor and Al-Masry Al-Youm unreachable).",
+  "date": "Sun, 13 Dec 2026 02:18:10 +0000",
+  "bytes": 9684621,
+  "dur": 807
  }
 ]
