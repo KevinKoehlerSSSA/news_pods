@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-11-14.mp3",
-  "title": "Cairo Desk \u2013 Saturday 14 November 2026",
-  "desc": "Sisi's push to regulate informal gold prospecting in the south and a chorus of loyalist party praise; Presidential decree allocates Red Sea coast land to the Finance Ministry for debt management and sukuk; University staff promised a pay rise from July 2027; Minya doctor's death and a muddled Interior Ministry statement; Mostafa Bakry on criticism and the \"crisis of awareness\"; Briefly: inclusive education, engineers' pensions, tomato prices, steel billet licences; And finally: a 91-year-old in the Quran recitation contest. Source note: only Al-Shorouk was reachable today.",
-  "date": "Sat, 14 Nov 2026 02:17:44 +0000",
-  "bytes": 9098829,
-  "dur": 758
- },
- {
   "file": "Cairo_Desk_2026-11-15.mp3",
   "title": "Cairo Desk \u2013 Sunday 15 November 2026",
   "desc": "Sunday 15 November 2026 (sourced from Al-Shorouk only; Al-Ahram, Al-Masry Al-Youm, Al-Dostor and Mada Masr unreachable). Red Sea land allocated to the finance ministry for debt reduction and sukuk, \"usufruct not sale\"; presidential directives on artisanal gold mining in the south via tribes, security agencies and army; Wafd Party reshuffles its executive bureau; Sisi on educational endowments and health spending; Public Prosecution launches AI data centre; Briefly: Alexandria building collapses, Abis farmers' compensation, industry's 20 per cent target, Minya doctor's death; And finally: Mubarak's \"I am afraid for my son\".",
@@ -238,5 +230,13 @@
   "date": "Sun, 13 Dec 2026 02:18:10 +0000",
   "bytes": 9684621,
   "dur": 807
+ },
+ {
+  "file": "Cairo_Desk_2026-12-14.mp3",
+  "title": "Cairo Desk \u2013 Monday 14 December 2026",
+  "desc": "Fuel price rise fallout: bread ring-fenced, loyalist TV hosts demand wage rise, MP asks about oil hedging; Parliament grills transport minister over the Warraq ring road disaster; Two Matsadaash journalists bailed as terrorism trial adjourned to 27 December; Senator Amira Saber calls for a unified law on violence against women; Medical staff pay before the health committee and the medical syndicates' board-fees row; Briefly: lawyer released after State Security questioning, Human Rights Council chief on trust, parking fees, children's media; And finally: the transport minister's challenge to truckers. Sources: Shorouk (Al-Ahram, Al-Dostor, Al-Masry Al-Youm and Mada Masr unreachable), supplemented by Al Jazeera and Egyptian Streets.",
+  "date": "Mon, 14 Dec 2026 02:16:48 +0000",
+  "bytes": 8625645,
+  "dur": 718
  }
 ]
