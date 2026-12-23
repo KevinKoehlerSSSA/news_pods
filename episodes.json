@@ -1,13 +1,5 @@
 [
  {
-  "file": "Cairo_Desk_2026-11-23.mp3",
-  "title": "Cairo Desk \u2013 Monday 23 November 2026",
-  "desc": "Union elections miss legal deadline as Labour Minister seeks one-year transition and amendments to Law 213 of 2017; Pound slides past 54 to the dollar, per TV host relayed by Al-Shorouk; Madbouly orders study of mobile phone prices; Dakahlia governor and Engineers Syndicate on the straightened Sunbulawain building; Judge Mohamed Sherine Fahmy complains to media regulator about Mamdouh Hamza; Financial Regulatory Authority standard consumer finance contract; Briefly: Wafd recount, doctor assignments to continue, Ismailia tutor videos; And finally: Maskan land lottery odds. Sources: Al-Shorouk, Mada Masr feed for background; Al-Ahram, Al-Dostor and Mada Masr site unreachable; Al-Masry Al-Youm blocked.",
-  "date": "Mon, 23 Nov 2026 02:17:34 +0000",
-  "bytes": 9456237,
-  "dur": 787
- },
- {
   "file": "Cairo_Desk_2026-11-24.mp3",
   "title": "Cairo Desk \u2013 Tuesday 24 November 2026",
   "desc": "Wafd Party freezes its internal election results and orders a full recount; Al-Shorouk column questions Mostaqbal Watan's claim to party pluralism; minimum wage, bread subsidy reform and poultry costs: the cost-of-living arithmetic disputed; Doctors' Syndicate rejects public scolding of medical staff on inspection visits; renewed push for a freedom of information law; presidential initiative to bring southern gold prospectors under state control; Briefly: World Bank policy financing, bread fortification, phone components customs, Talbeya case; And finally: four billion surplus eggs. Sources: Al-Shorouk only; Al-Ahram, Al-Dostour, Mada Masr and Al-Masry Al-Youm unreachable.",
@@ -238,5 +230,13 @@
   "date": "Tue, 22 Dec 2026 02:19:34 +0000",
   "bytes": 9586413,
   "dur": 798
+ },
+ {
+  "file": "Cairo_Desk_2026-12-23.mp3",
+  "title": "Cairo Desk \u2013 Wednesday 23 December 2026",
+  "desc": "Egypt publishes its first full poverty rate in six years, a record 36.6 per cent, and the politics of the delay; Cash subsidy switch postponed until after Eid al-Fitr as the supply ministry and bakers dispute who proposed a smaller loaf; Warraq Island residents block the development authority and object to concrete walls; Alexandria teacher bailed over viral classroom videos and unlicensed tutoring; MP seeks two-year freeze on private and international school fees; Briefly: Cairo Airport departure fee, social insurance minimum, Uber's legal status, EIPR critique of the family law draft; And finally: the small-change shortage and \"hidden inflation\". Sources: Al-Shorouk, Al-Manassa and Zawia3; Al-Ahram, Al-Dostour, Al-Masry Al-Youm and Mada Masr could not be reached.",
+  "date": "Wed, 23 Dec 2026 02:17:41 +0000",
+  "bytes": 9911277,
+  "dur": 825
  }
 ]
