@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-25.mp3",
-  "title": "Tunis Desk \u2013 Wednesday 25 November 2026",
-  "desc": "27 MPs reject the 2027 finance bill as Nawaat dissects a 14.6 billion dinar deficit and new central bank financing; Abir Moussi begins a 16-day hunger strike in prison; economist Moez Joudi held under anti-terror and money-laundering laws; UGTT says it was sidelined from Transtu and SNTRI reform; MPs question the provisional judicial council while Nawaat challenges the justice minister on prisons; Briefly: detention warrants for MP Tarak Mahdi, one-year sentence for activist Wael Zarrouk, community companies; And finally: the biodegradable bag levy nobody can verify.",
-  "date": "Wed, 25 Nov 2026 02:10:54 +0000",
-  "bytes": 9760077,
-  "dur": 813
- },
- {
   "file": "Tunis_Desk_2026-11-26.mp3",
   "title": "Tunis Desk \u2013 Thursday 26 November 2026",
   "desc": "Electoral commission chief Farouk Bouasker clashes with MPs over protocol and immunity, and sets legislative elections for November-December 2027; Justice Minister Leila Jaffel's row with deputies widens as immunity requests multiply, with Nawaat on prison conditions; Finance committees approve the 2027 finance bill as Nawaat attacks central-bank financing; Ridha Belhaj writes from prison, blogger Moez Hadj Mansour jailed, bar association warns on judicial independence; National Council of Regions and Districts members say it has no powers; Briefly: families of Tunisians in the Russian army, external debt, olive harvest; And finally: a metro line to Tunis-Carthage airport. Sources: Business News, Tunisie Numerique, Assabah News, Nawaat, Inkyfada, La Presse.",
@@ -238,5 +230,13 @@
   "date": "Thu, 24 Dec 2026 02:10:14 +0000",
   "bytes": 9806157,
   "dur": 817
+ },
+ {
+  "file": "Tunis_Desk_2026-12-25.mp3",
+  "title": "Tunis Desk \u2013 Friday 25 December 2026",
+  "desc": "Chawki Tabib's appeal trial opens amid international mobilisation, and ex-magistrates' association head Khaled Abbas is detained in a financial case; the state's rescue package for the olive oil season, including a fixed price of 9.8 dinars per litre; parliament ratifies seven water-sector loans worth 213.5 million euros; avoiding tensions next summer, in La Presse and Inkyfada; young doctors escalate toward a general hospital strike (Nawaat); the anti-speculation campaign and warehouse operators; Briefly: Mekchar trial postponed, rapper ALA stays in detention, fodder prices, the Anis Lounifi repatriation appeal; And finally: El Mourouj residents care for stray dogs. Tunisie Num\u00e9rique could not be reached.",
+  "date": "Fri, 25 Dec 2026 02:11:34 +0000",
+  "bytes": 10487277,
+  "dur": 873
  }
 ]
