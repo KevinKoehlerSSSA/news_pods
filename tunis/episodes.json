@@ -1,13 +1,5 @@
 [
  {
-  "file": "Tunis_Desk_2026-11-27.mp3",
-  "title": "Tunis Desk \u2013 Friday 27 November 2026",
-  "desc": "Election authority chief clashes with MPs over protocol and mandates as he sets a November-December 2027 window for legislative elections; 2027 finance bill clears committee as Nawaat questions central bank financing and domestic borrowing; health insurance fund arrears push drug wholesalers to the brink; justice minister's account of prisons challenged by Nawaat and Inkyfada, civil society plans 17 December mobilisation; immunity vote looms, regional council seeks more powers; Briefly: central bank holds at 7 per cent, Maher Chaabane bank-loan trial opens, MPs urge media rescue plan, Zenith Energy pauses arbitration, La Presse on Saied's environmental vigilance; And finally: the science academy that exists only on Facebook.",
-  "date": "Fri, 27 Nov 2026 02:15:22 +0000",
-  "bytes": 9815373,
-  "dur": 817
- },
- {
   "file": "Tunis_Desk_2026-11-28.mp3",
   "title": "Tunis Desk \u2013 Saturday 28 November 2026",
   "desc": "2027 finance bill heads to joint plenary on Monday as 27 deputies threaten to stay away and solar tax breaks are struck out; human rights league says thirty prisoners died in the summer heat, contradicting the justice minister, and Ayachi Hammami's family denounces his detention conditions; budget hearings air questions on the provisional judicial council and a speaker-versus-ISIE protocol row, with legislative elections expected late 2027; families of Tunisians recruited by Russia say the state is silent (Inkyfada); state-enterprise losses and the public pension deficit; Briefly: Maher Chaabane reportedly sentenced to 25 years, central bank holds at 7%; And finally: Chim\u00e8ne Badi's Tunis concert cancelled after boycott calls. Sources: Business News, Tunisie Num\u00e9rique, Assabah News, Nawaat, Inkyfada; La Presse unreachable (HTTP 503).",
@@ -238,5 +230,13 @@
   "date": "Sat, 26 Dec 2026 02:11:31 +0000",
   "bytes": 9067149,
   "dur": 755
+ },
+ {
+  "file": "Tunis_Desk_2026-12-27.mp3",
+  "title": "Tunis Desk \u2013 Sunday 27 December 2026",
+  "desc": "Corruption courts: seventeen years for former Court of Cassation head Tayeb Rached, six years for fugitive businessman Ghazi Karoui, new appeal rulings for Chafik Jarraya, Chawki Tabib's sentence cut; Abir Moussi moved from prison to hospital for tests; jewellers launch open-ended strike in the Tunis medina; young doctors escalate as health ministry stays silent (Nawaat); Tunisia slips on budget transparency; government digitises social security services as La Presse editorial slams the administration; Briefly: new central bank vice-governor, six months for MP Fatma Mseddi, tax debt instalments to 2032, tourist bookings down; And finally: STEG's smart meters. Sources: Business News, Assabah, La Presse, Nawaat; Tunisie Num\u00e9rique unreachable.",
+  "date": "Sun, 27 Dec 2026 02:12:31 +0000",
+  "bytes": 10267821,
+  "dur": 855
  }
 ]
