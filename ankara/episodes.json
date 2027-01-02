@@ -1,13 +1,5 @@
 [
  {
-  "file": "Ankara_Desk_2026-12-03.mp3",
-  "title": "Ankara Desk \u2013 Thursday 3 December 2026",
-  "desc": "Imamoglu's Belgian degree: forgery probe, ministers call it fraud, universities cut ties with VUB, Erdogan and Ozel trade blows; Erdogan receives DEM Party delegation as parliament's peace-process monitoring commission prepares to meet; A-K-P and M-H-P vote down motion to publish the investment fund scandal list; officials float early elections in spring 2028, plus a new poll; Briefly: Ahmet Ozer conviction upheld, Corlu train verdicts upheld, data on sick prisoners withheld, tougher laws on new-generation gangs; And finally: the missing Medusa of the Basilica Cistern.",
-  "date": "Thu, 03 Dec 2026 02:14:01 +0000",
-  "bytes": 9374445,
-  "dur": 781
- },
- {
   "file": "Ankara_Desk_2026-12-04.mp3",
   "title": "Ankara Desk \u2013 Friday 4 December 2026",
   "desc": "Parliament's peace process monitoring commission meets without the New Party and the Iyi Party, after Erdogan receives the DEM Party; A-K-P drops liability shield for officials in the investment fund liquidation as Imamoglu and Erdogan trade barbs, and an opposition economist flags central bank reserve losses; prosecutors send questions to Belgium over Imamoglu's new degree as Ozel says his party is ready for early elections; record X account blocking in three months, per a free speech group; Briefly: November inflation, Murat Cepni released, Halk TV witness statements, A-K-P appointment; And finally: the Medusas of the Basilica Cistern. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
@@ -238,5 +230,13 @@
   "date": "Fri, 01 Jan 2027 02:15:31 +0000",
   "bytes": 9678285,
   "dur": 806
+ },
+ {
+  "file": "Ankara_Desk_2027-01-02.mp3",
+  "title": "Ankara Desk \u2013 Saturday 2 January 2027",
+  "desc": "Erdogan's New Year call to end polarised politics and the \"spirit of 467\", versus Imamoglu's prison message as 32 mayors start 2027 in jail; Ocalan gets a formal coordinating role in the Kurdish peace process as Ankara weighs the PKK leadership's future; the fund investigation reaches AKP figures Hulusi Akar and Fatma Betul Sayan Kaya; electricity subsidy cuts, toll hikes and duelling 2027 economic forecasts; Kilicdaroglu pledges eventual exit as the CHP\u2013YENI Party split deepens; Briefly: Turkish Cypriot journalist jailed, X account blocks, Mucur hiring inquiry; And finally: the Sirnak governor's self-requested X ban. Sources: Daily Sabah, Hurriyet Daily News, Cumhuriyet, bianet (T24 and Medyascope unreachable).",
+  "date": "Sat, 02 Jan 2027 02:13:06 +0000",
+  "bytes": 9241101,
+  "dur": 770
  }
 ]
